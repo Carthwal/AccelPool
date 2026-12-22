@@ -1,0 +1,7 @@
+NVIDIA GeForce GTX 1660 SUPER dedicated_MiB=5966 local_budget_MiB=5198 usage_MiB=11 timestamp_Hz=1000000000
+AMD Radeon RX 580 2048SP dedicated_MiB=8170 local_budget_MiB=7402 usage_MiB=0 timestamp_Hz=25000000
+4x64KiB eviction_us=22044.1
+4x64KiB prefetch_us=16865.5
+debug messages=0 warnings_or_worse=0
+debug messages=0 warnings_or_worse=0
+PASS page versions, dirty writes, cancellation, LRU, eviction and restore

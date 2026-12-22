@@ -1,0 +1,11 @@
+mode=display-test
+submitted=62
+presented=60
+peak_slots=3
+discarded=2
+skipped=0
+mean_submit_to_present_ms=8.71711
+max_submit_to_present_ms=53.837
+pixel_checked=62
+distinct_colors=44
+window_checks=55

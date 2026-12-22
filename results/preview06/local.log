@@ -1,0 +1,4 @@
+NVIDIA GeForce GTX 1660 SUPER dedicated_MiB=5966 local_budget_MiB=5198 usage_MiB=11 timestamp_Hz=1000000000
+debug messages=0 warnings_or_worse=0
+gtx frames=16 rx_frames=0 wall_fps=386.658 gpu_interval_1pct_low=360.044 p50_ms=2.603 p95_ms=2.777 p99_ms=2.777
+PASS

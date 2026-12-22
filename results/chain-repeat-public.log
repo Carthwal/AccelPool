@@ -1,0 +1,24 @@
+Results in "<project>\\results\\chain-repeat"
+NVIDIA GeForce GTX 1660 SUPER dedicated_MiB=5966 local_budget_MiB=5198 usage_MiB=10 timestamp_Hz=1000000000
+AMD Radeon RX 580 2048SP dedicated_MiB=8170 local_budget_MiB=7402 usage_MiB=2 timestamp_Hz=25000000
+Preparing three filters and CPU reference images...
+Verified 100 / 1000 blocks
+Verified 200 / 1000 blocks
+Verified 300 / 1000 blocks
+Verified 400 / 1000 blocks
+Verified 500 / 1000 blocks
+Verified 600 / 1000 blocks
+Verified 700 / 1000 blocks
+Verified 800 / 1000 blocks
+Verified 900 / 1000 blocks
+Verified 1000 / 1000 blocks
+Three bilateral passes, 256 x 144, 1000 measurements per route
+Route          Median ms     P95 ms     P99 ms
+GTX                6.140      8.450     10.245
+RX-each           10.989     14.042     15.864
+RX-chain           7.092      8.636     10.230
+Adaptive           6.009      8.454      9.314
+Adaptive chose RX on 38 of 1000 frames.
+RX-each transfers 864 KiB per frame. RX-chain transfers 288 KiB.
+All outputs verified. These are synthetic times, not game FPS.
+PASS

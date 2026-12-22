@@ -1,0 +1,18 @@
+-- Selecting Windows SDK version 10.0.26100.0 to target Windows 10.0.26200.
+-- Configuring done (0.0s)
+-- Generating done (0.2s)
+-- Build files have been written to: <project>/build
+MSBuild version 17.14.60+43b635718 for .NET Framework
+
+  pool_tests.vcxproj -> <project>\build\Release\pool_tests.exe
+  main.cpp
+  accelpool.vcxproj -> <project>\build\Release\accelpool.exe
+Internal ctest changing into directory: <project>/build
+Test project <project>/build
+    Start 1: logic
+1/1 Test #1: logic ............................   Passed    0.02 sec
+
+100% tests passed, 0 tests failed out of 1
+
+Total Test time (real) =   0.03 sec
+46 checks passed

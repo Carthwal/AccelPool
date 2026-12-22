@@ -1,0 +1,5 @@
+Owned synthetic rendering only. depth=3 lights=512 iterations=1024 present=1 D3D11=1 debug=1 input_latency=unmeasured
+gtx frames=16 rx_frames=0 wall_fps=404.112 gpu_interval_1pct_low=324.402 p50_ms=2.331 p95_ms=3.083 p99_ms=3.083
+mixed frames=16 rx_frames=16 wall_fps=383.991 gpu_interval_1pct_low=226.341 p50_ms=2.464 p95_ms=4.418 p99_ms=4.418
+adaptive frames=16 rx_frames=0 wall_fps=400.322 gpu_interval_1pct_low=348.772 p50_ms=2.331 p95_ms=2.867 p99_ms=2.867
+PASS

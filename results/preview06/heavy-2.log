@@ -1,0 +1,6 @@
+NVIDIA GeForce GTX 1660 SUPER dedicated_MiB=5966 local_budget_MiB=5198 usage_MiB=10 timestamp_Hz=1000000000
+AMD Radeon RX 580 2048SP dedicated_MiB=8170 local_budget_MiB=7402 usage_MiB=0 timestamp_Hz=25000000
+gtx frames=384 rx_frames=0 wall_fps=302.008 gpu_interval_1pct_low=224.263 p50_ms=3.031 p95_ms=4.074 p99_ms=4.385
+mixed frames=384 rx_frames=384 wall_fps=307.827 gpu_interval_1pct_low=184.684 p50_ms=2.988 p95_ms=4.047 p99_ms=4.340
+adaptive frames=384 rx_frames=0 wall_fps=303.357 gpu_interval_1pct_low=226.086 p50_ms=3.019 p95_ms=4.115 p99_ms=4.366
+PASS

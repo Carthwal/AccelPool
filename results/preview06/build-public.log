@@ -1,0 +1,24 @@
+-- Selecting Windows SDK version 10.0.26100.0 to target Windows 10.0.26200.
+-- Configuring done (0.0s)
+-- Generating done (0.3s)
+-- Build files have been written to: <project>/build
+MSBuild version 17.14.60+43b635718 for .NET Framework
+
+  pool_tests.vcxproj -> <project>\build\Release\pool_tests.exe
+  pool_probe.vcxproj -> <project>\build\native\Release\pool_probe.exe
+  pool_submission.vcxproj -> <project>\build\native\Release\pool_submission.lib
+  pool_pages.vcxproj -> <project>\build\native\Release\pool_pages.exe
+  accelpool.vcxproj -> <project>\build\Release\accelpool.exe
+  pool_client.vcxproj -> <project>\build\native\Release\pool_client.exe
+  pool_ddi_test.vcxproj -> <project>\build\native\Release\pool_ddi_test.exe
+  pool_render.vcxproj -> <project>\build\native\Release\pool_render.exe
+Internal ctest changing into directory: <project>/build
+Test project <project>/build
+    Start 1: logic
+1/2 Test #1: logic ............................   Passed    0.01 sec
+    Start 2: native_contracts
+2/2 Test #2: native_contracts .................   Passed    0.01 sec
+
+100% tests passed, 0 tests failed out of 2
+
+Total Test time (real) =   0.03 sec

@@ -1,0 +1,9 @@
+Three bilateral passes, 256 x 144, 1000 measurements per route
+Route          Median ms     P95 ms     P99 ms
+GTX                6.007      8.366      9.174
+RX-each           10.775     13.698     14.620
+RX-chain           6.965      8.452      9.773
+Adaptive           6.005      8.407      9.293
+Adaptive chose RX on 35 of 1000 frames.
+RX-each transfers 864 KiB per frame. RX-chain transfers 288 KiB.
+All outputs verified. These are synthetic times, not game FPS.

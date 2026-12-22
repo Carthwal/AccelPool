@@ -1,0 +1,5 @@
+session=1 presented=8 submitted=8 discarded=0 skipped=0 peak_slots=1
+session=2 presented=8 submitted=8 discarded=0 skipped=0 peak_slots=1
+session=3 presented=8 submitted=8 discarded=0 skipped=0 peak_slots=1
+session=4 presented=8 submitted=8 discarded=0 skipped=0 peak_slots=1
+sessions=4 total_presented=32

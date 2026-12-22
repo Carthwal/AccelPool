@@ -1,0 +1,8 @@
+NVIDIA GeForce GTX 1660 SUPER dedicated_MiB=5966 local_budget_MiB=5198 usage_MiB=11 timestamp_Hz=1000000000
+AMD Radeon RX 580 2048SP dedicated_MiB=8170 local_budget_MiB=7402 usage_MiB=0 timestamp_Hz=25000000
+NVIDIA GeForce GTX 1660 SUPER dedicated_MiB=5966 local_budget_MiB=5198 usage_MiB=11 timestamp_Hz=1000000000
+debug messages=0 warnings_or_worse=0
+gtx frames=16 rx_frames=0 wall_fps=396.744 gpu_interval_1pct_low=298.717 p50_ms=2.334 p95_ms=3.348 p99_ms=3.348
+PASS
+drain: dev->GetDeviceRemovedReason() failed 0x887A0005 removal=0x887a0005
+device removed: rx->dev->GetDeviceRemovedReason() failed 0x887A0005; retrying fresh GTX-only session

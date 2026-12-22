@@ -1,0 +1,13 @@
+/.upstream/
+/build/
+/runs/*
+!/runs/.gitkeep
+/.vs/
+/bin/accelpool.exe
+/results/build.log
+/results/preview06/build.log
+/results/chain-debug.log
+/results/chain-long.log
+/results/chain-repeat.log
+/results/routing06/monitor.log
+/results/routing06/status.log

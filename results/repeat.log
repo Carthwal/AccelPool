@@ -1,0 +1,25 @@
+NVIDIA GeForce GTX 1660 SUPER dedicated_MiB=5966 local_budget_MiB=5198 usage_MiB=10 timestamp_Hz=1000000000
+AMD Radeon RX 580 2048SP dedicated_MiB=8170 local_budget_MiB=7402 usage_MiB=2 timestamp_Hz=25000000
+GTX-RX bytes=65536 median_us=351.500 p95_us=467.600 effective_GBps=0.186 verified=21
+RX-GTX bytes=65536 median_us=377.400 p95_us=1065.700 effective_GBps=0.174 verified=21
+GTX-RX bytes=262144 median_us=360.000 p95_us=838.200 effective_GBps=0.728 verified=21
+RX-GTX bytes=262144 median_us=590.900 p95_us=2031.000 effective_GBps=0.444 verified=21
+GTX-RX bytes=1048576 median_us=2053.200 p95_us=2362.000 effective_GBps=0.511 verified=21
+RX-GTX bytes=1048576 median_us=2014.500 p95_us=3372.900 effective_GBps=0.521 verified=21
+GTX-RX bytes=4194304 median_us=6902.000 p95_us=7794.600 effective_GBps=0.608 verified=21
+RX-GTX bytes=4194304 median_us=6916.400 p95_us=8436.900 effective_GBps=0.606 verified=21
+GTX-RX bytes=8294400 median_us=14729.900 p95_us=15696.100 effective_GBps=0.563 verified=21
+RX-GTX bytes=8294400 median_us=6932.500 p95_us=9890.500 effective_GBps=1.196 verified=21
+GTX-RX bytes=16777216 median_us=20939.400 p95_us=24368.300 effective_GBps=0.801 verified=21
+RX-GTX bytes=16777216 median_us=12428.500 p95_us=17398.600 effective_GBps=1.350 verified=21
+page bytes=1048576 median_evict_us=8396.750 median_restore_us=7130.950 verified=10
+page bytes=8388608 median_evict_us=19402.500 median_restore_us=18438.650 verified=10
+noise bytes=65536 draw_cycles=8 RX_choices=0/42 final_local_median_us=1433.000 final_remote_median_us=6557.600
+noise bytes=65536 draw_cycles=640 RX_choices=0/42 final_local_median_us=2217.700 final_remote_median_us=5800.650
+noise bytes=65536 draw_cycles=4096 RX_choices=0/42 final_local_median_us=5425.250 final_remote_median_us=5932.950
+bilateral bytes=147456 draw_cycles=8 RX_choices=0/42 final_local_median_us=301.750 final_remote_median_us=1510.100
+bilateral bytes=147456 draw_cycles=640 RX_choices=0/42 final_local_median_us=1042.000 final_remote_median_us=2017.150
+bilateral bytes=147456 draw_cycles=4096 RX_choices=0/42 final_local_median_us=5167.850 final_remote_median_us=7753.100
+noise bytes=262144 draw_cycles=4096 RX_choices=0/42 final_local_median_us=7283.750 final_remote_median_us=14480.350
+bilateral bytes=344064 draw_cycles=4096 RX_choices=0/42 final_local_median_us=5647.750 final_remote_median_us=7366.100
+PASS

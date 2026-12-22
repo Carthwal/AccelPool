@@ -1,0 +1,7 @@
+NVIDIA GeForce GTX 1660 SUPER dedicated_MiB=5966 local_budget_MiB=5198 usage_MiB=10 timestamp_Hz=1000000000
+AMD Radeon RX 580 2048SP dedicated_MiB=8170 local_budget_MiB=7402 usage_MiB=0 timestamp_Hz=25000000
+LUID=0:12f63 D3D11_FL=0xb000 WDDM_KMT=3200 physical=1 D3D12_nodes=1 render=1 display=1 indirect=0 paravirtual=0 compute_only=0 cross_node_tier=0 cross_adapter_row_major=0
+LUID=0:1429e D3D11_FL=0xb000 WDDM_KMT=3100 physical=1 D3D12_nodes=1 render=1 display=1 indirect=0 paravirtual=0 compute_only=0 cross_node_tier=0 cross_adapter_row_major=0
+GTX->RX 65536 bytes fence+copy_us=1689.7
+RX->GTX 65536 bytes fence+copy_us=925.1
+PASS

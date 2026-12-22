@@ -1,0 +1,508 @@
+{
+  "pipeline": [
+    {
+      "trial": "GTX",
+      "wall": {
+        "n": 32,
+        "median_us": 5847.45,
+        "p95_us": 7978.8,
+        "p99_us": 8145.3
+      },
+      "filters": {
+        "n": 32,
+        "median_us": 526.256,
+        "p95_us": 676.512,
+        "p99_us": 851.52
+      },
+      "render": {
+        "n": 32,
+        "median_us": 4742.944,
+        "p95_us": 7243.776,
+        "p99_us": 7298.848
+      },
+      "rx_count": 0
+    },
+    {
+      "trial": "RX-each",
+      "wall": {
+        "n": 32,
+        "median_us": 11774.05,
+        "p95_us": 14484.5,
+        "p99_us": 15553.8
+      },
+      "filters": {
+        "n": 32,
+        "median_us": 5643.12,
+        "p95_us": 5657.92,
+        "p99_us": 5664.96
+      },
+      "render": {
+        "n": 32,
+        "median_us": 4759.568,
+        "p95_us": 7331.392,
+        "p99_us": 7739.072
+      },
+      "rx_count": 32
+    },
+    {
+      "trial": "RX-chain",
+      "wall": {
+        "n": 32,
+        "median_us": 7248.4,
+        "p95_us": 9362.2,
+        "p99_us": 10513.1
+      },
+      "filters": {
+        "n": 32,
+        "median_us": 5648.64,
+        "p95_us": 5657.44,
+        "p99_us": 5657.92
+      },
+      "render": {
+        "n": 32,
+        "median_us": 4741.776,
+        "p95_us": 6104.928,
+        "p99_us": 6216.704
+      },
+      "rx_count": 32
+    },
+    {
+      "trial": "Adaptive",
+      "wall": {
+        "n": 32,
+        "median_us": 5708.45,
+        "p95_us": 7913.6,
+        "p99_us": 8624.9
+      },
+      "filters": {
+        "n": 32,
+        "median_us": 525.968,
+        "p95_us": 679.424,
+        "p99_us": 688.608
+      },
+      "render": {
+        "n": 32,
+        "median_us": 4742.72,
+        "p95_us": 6786.784,
+        "p99_us": 6817.728
+      },
+      "rx_count": 0
+    }
+  ],
+  "transfer": [
+    {
+      "series": "GTX-RX, 1048576",
+      "wall": {
+        "n": 21,
+        "median_us": 946.6,
+        "p95_us": 3142.5,
+        "p99_us": 3283.4
+      }
+    },
+    {
+      "series": "GTX-RX, 16777216",
+      "wall": {
+        "n": 21,
+        "median_us": 20949.0,
+        "p95_us": 24960.7,
+        "p99_us": 25004.4
+      }
+    },
+    {
+      "series": "GTX-RX, 262144",
+      "wall": {
+        "n": 21,
+        "median_us": 504.5,
+        "p95_us": 1376.6,
+        "p99_us": 1699.2
+      }
+    },
+    {
+      "series": "GTX-RX, 4194304",
+      "wall": {
+        "n": 21,
+        "median_us": 6982.4,
+        "p95_us": 8103.5,
+        "p99_us": 8481.0
+      }
+    },
+    {
+      "series": "GTX-RX, 65536",
+      "wall": {
+        "n": 21,
+        "median_us": 257.9,
+        "p95_us": 457.4,
+        "p99_us": 1925.9
+      }
+    },
+    {
+      "series": "GTX-RX, 8294400",
+      "wall": {
+        "n": 21,
+        "median_us": 13256.8,
+        "p95_us": 14816.8,
+        "p99_us": 15761.3
+      }
+    },
+    {
+      "series": "RX-GTX, 1048576",
+      "wall": {
+        "n": 21,
+        "median_us": 1026.6,
+        "p95_us": 2339.1,
+        "p99_us": 5090.0
+      }
+    },
+    {
+      "series": "RX-GTX, 16777216",
+      "wall": {
+        "n": 21,
+        "median_us": 14001.8,
+        "p95_us": 17919.4,
+        "p99_us": 18013.7
+      }
+    },
+    {
+      "series": "RX-GTX, 262144",
+      "wall": {
+        "n": 21,
+        "median_us": 405.6,
+        "p95_us": 782.6,
+        "p99_us": 1932.1
+      }
+    },
+    {
+      "series": "RX-GTX, 4194304",
+      "wall": {
+        "n": 21,
+        "median_us": 6393.5,
+        "p95_us": 7164.1,
+        "p99_us": 9576.5
+      }
+    },
+    {
+      "series": "RX-GTX, 65536",
+      "wall": {
+        "n": 21,
+        "median_us": 378.8,
+        "p95_us": 758.1,
+        "p99_us": 2961.0
+      }
+    },
+    {
+      "series": "RX-GTX, 8294400",
+      "wall": {
+        "n": 21,
+        "median_us": 5499.7,
+        "p95_us": 10971.1,
+        "p99_us": 11104.6
+      }
+    }
+  ],
+  "paging": [
+    {
+      "bytes": 1048576,
+      "evict": {
+        "n": 10,
+        "median_us": 10772.05,
+        "p95_us": 13528.8,
+        "p99_us": 13528.8
+      },
+      "restore": {
+        "n": 10,
+        "median_us": 8577.1,
+        "p95_us": 13722.1,
+        "p99_us": 13722.1
+      }
+    },
+    {
+      "bytes": 8388608,
+      "evict": {
+        "n": 10,
+        "median_us": 24639.9,
+        "p95_us": 27390.0,
+        "p99_us": 27390.0
+      },
+      "restore": {
+        "n": 10,
+        "median_us": 22654.4,
+        "p95_us": 24737.4,
+        "p99_us": 24737.4
+      }
+    }
+  ],
+  "frames": [
+    {
+      "series": "bilateral, 147456, 4096",
+      "local": {
+        "n": 12,
+        "median_us": 5135.4,
+        "p95_us": 7627.5,
+        "p99_us": 7627.5
+      },
+      "remote": {
+        "n": 12,
+        "median_us": 5632.7,
+        "p95_us": 8268.5,
+        "p99_us": 8268.5
+      },
+      "local_kernel": {
+        "n": 12,
+        "median_us": 175.76,
+        "p95_us": 176.32,
+        "p99_us": 176.32
+      },
+      "remote_kernel": {
+        "n": 12,
+        "median_us": 1885.28,
+        "p95_us": 1890.4,
+        "p99_us": 1890.4
+      },
+      "adaptive": {
+        "n": 42,
+        "median_us": 5920.2,
+        "p95_us": 8049.7,
+        "p99_us": 8792.3
+      },
+      "adaptive_rx": 5
+    },
+    {
+      "series": "bilateral, 147456, 640",
+      "local": {
+        "n": 12,
+        "median_us": 1064.6,
+        "p95_us": 2803.5,
+        "p99_us": 2803.5
+      },
+      "remote": {
+        "n": 12,
+        "median_us": 3086.6,
+        "p95_us": 6928.0,
+        "p99_us": 6928.0
+      },
+      "local_kernel": {
+        "n": 12,
+        "median_us": 175.824,
+        "p95_us": 527.872,
+        "p99_us": 527.872
+      },
+      "remote_kernel": {
+        "n": 12,
+        "median_us": 1880.8,
+        "p95_us": 1888.96,
+        "p99_us": 1888.96
+      },
+      "adaptive": {
+        "n": 42,
+        "median_us": 1049.85,
+        "p95_us": 2142.2,
+        "p99_us": 3166.7
+      },
+      "adaptive_rx": 0
+    },
+    {
+      "series": "bilateral, 147456, 8",
+      "local": {
+        "n": 12,
+        "median_us": 328.7,
+        "p95_us": 898.1,
+        "p99_us": 898.1
+      },
+      "remote": {
+        "n": 12,
+        "median_us": 2393.3,
+        "p95_us": 5210.8,
+        "p99_us": 5210.8
+      },
+      "local_kernel": {
+        "n": 12,
+        "median_us": 175.968,
+        "p95_us": 176.448,
+        "p99_us": 176.448
+      },
+      "remote_kernel": {
+        "n": 12,
+        "median_us": 1115.04,
+        "p95_us": 1885.6,
+        "p99_us": 1885.6
+      },
+      "adaptive": {
+        "n": 42,
+        "median_us": 332.6,
+        "p95_us": 530.6,
+        "p99_us": 1181.4
+      },
+      "adaptive_rx": 0
+    },
+    {
+      "series": "bilateral, 344064, 4096",
+      "local": {
+        "n": 12,
+        "median_us": 8208.7,
+        "p95_us": 20737.8,
+        "p99_us": 20737.8
+      },
+      "remote": {
+        "n": 12,
+        "median_us": 8541.05,
+        "p95_us": 16707.5,
+        "p99_us": 16707.5
+      },
+      "local_kernel": {
+        "n": 12,
+        "median_us": 492.688,
+        "p95_us": 1058.816,
+        "p99_us": 1058.816
+      },
+      "remote_kernel": {
+        "n": 12,
+        "median_us": 3583.2,
+        "p95_us": 3586.88,
+        "p99_us": 3586.88
+      },
+      "adaptive": {
+        "n": 42,
+        "median_us": 6177.55,
+        "p95_us": 8638.0,
+        "p99_us": 9152.9
+      },
+      "adaptive_rx": 0
+    },
+    {
+      "series": "noise, 262144, 4096",
+      "local": {
+        "n": 12,
+        "median_us": 8659.95,
+        "p95_us": 12018.9,
+        "p99_us": 12018.9
+      },
+      "remote": {
+        "n": 12,
+        "median_us": 9806.1,
+        "p95_us": 15501.2,
+        "p99_us": 15501.2
+      },
+      "local_kernel": {
+        "n": 12,
+        "median_us": 2178.816,
+        "p95_us": 2764.8,
+        "p99_us": 2764.8
+      },
+      "remote_kernel": {
+        "n": 12,
+        "median_us": 8225.12,
+        "p95_us": 14032.0,
+        "p99_us": 14032.0
+      },
+      "adaptive": {
+        "n": 42,
+        "median_us": 7149.7,
+        "p95_us": 9197.9,
+        "p99_us": 17746.3
+      },
+      "adaptive_rx": 0
+    },
+    {
+      "series": "noise, 65536, 4096",
+      "local": {
+        "n": 12,
+        "median_us": 6375.45,
+        "p95_us": 7555.8,
+        "p99_us": 7555.8
+      },
+      "remote": {
+        "n": 12,
+        "median_us": 6351.05,
+        "p95_us": 8670.3,
+        "p99_us": 8670.3
+      },
+      "local_kernel": {
+        "n": 12,
+        "median_us": 473.184,
+        "p95_us": 2084.864,
+        "p99_us": 2084.864
+      },
+      "remote_kernel": {
+        "n": 12,
+        "median_us": 4869.76,
+        "p95_us": 4931.2,
+        "p99_us": 4931.2
+      },
+      "adaptive": {
+        "n": 42,
+        "median_us": 6246.9,
+        "p95_us": 8579.0,
+        "p99_us": 8630.1
+      },
+      "adaptive_rx": 6
+    },
+    {
+      "series": "noise, 65536, 640",
+      "local": {
+        "n": 12,
+        "median_us": 1739.15,
+        "p95_us": 4051.0,
+        "p99_us": 4051.0
+      },
+      "remote": {
+        "n": 12,
+        "median_us": 4560.75,
+        "p95_us": 9349.8,
+        "p99_us": 9349.8
+      },
+      "local_kernel": {
+        "n": 12,
+        "median_us": 619.744,
+        "p95_us": 2504.704,
+        "p99_us": 2504.704
+      },
+      "remote_kernel": {
+        "n": 12,
+        "median_us": 2677.76,
+        "p95_us": 4931.36,
+        "p99_us": 4931.36
+      },
+      "adaptive": {
+        "n": 42,
+        "median_us": 1737.3,
+        "p95_us": 3822.4,
+        "p99_us": 3910.3
+      },
+      "adaptive_rx": 0
+    },
+    {
+      "series": "noise, 65536, 8",
+      "local": {
+        "n": 12,
+        "median_us": 1767.65,
+        "p95_us": 6560.9,
+        "p99_us": 6560.9
+      },
+      "remote": {
+        "n": 12,
+        "median_us": 6731.8,
+        "p95_us": 10470.9,
+        "p99_us": 10470.9
+      },
+      "local_kernel": {
+        "n": 12,
+        "median_us": 1488.832,
+        "p95_us": 3242.528,
+        "p99_us": 3242.528
+      },
+      "remote_kernel": {
+        "n": 12,
+        "median_us": 4931.04,
+        "p95_us": 4931.36,
+        "p99_us": 4931.36
+      },
+      "adaptive": {
+        "n": 42,
+        "median_us": 1751.0,
+        "p95_us": 4237.7,
+        "p99_us": 7341.5
+      },
+      "adaptive_rx": 0
+    }
+  ]
+}

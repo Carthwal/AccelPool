@@ -1,0 +1,6 @@
+Owned D3D12 workload, 288 measured frames per route
+GTX only: 6.006 ms/frame
+GTX + RX: 5.986 ms/frame
+RX results ready before GTX draw: 276 / 288
+Throughput change: 0.337%
+Timing includes queue fill, drain and verification. No game was measured.

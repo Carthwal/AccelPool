@@ -1,0 +1,2 @@
+Owned synthetic rendering only. depth=2 lights=512 iterations=1024 present=0 D3D11=0 debug=1 input_latency=unmeasured
+FAIL: rx->dev->GetDeviceRemovedReason() failed 0x887A0005 GTX=0x0 RX=0x887a0005

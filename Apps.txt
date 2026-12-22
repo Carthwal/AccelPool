@@ -1,0 +1,2 @@
+# Retired in AccelPool 0.5. Auto follows foreground app windows without a list.
+# Previous entries and exclusions have no effect. Use Ctrl+Alt+F10 to pause.

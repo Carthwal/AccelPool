@@ -1,0 +1,3 @@
+block,mode,frames,rx_frames,wall_us,gtx_engine_pct,rx_engine_pct,gtx_usage,gtx_budget,rx_usage,rx_budget
+0,gtx,8,0,29675.1,30.46990152,0,20320256,5450498048,1007616,7762595840
+0,mixed,8,8,20668.9,28.73067941,65.35338864,20320256,5450498048,1138688,7762595840
